@@ -41,6 +41,8 @@
 
 ## 动态
 
+- **[2026-11-28]** 📊 [LongLongTextBench](https://huggingface.co/datasets/OpenMOSS-Team/LongLongTextBench) 和 [RealLayoutArena](https://huggingface.co/datasets/OpenMOSS-Team/RealLayoutArena) 已在 Hugging Face 公开。
+
 - **[2026-10-20]** 🚀 **MOSS-Image** 系列现已上线 [MOSI API Platform](https://platform.mosi.cn/?utm_source=github&utm_medium=readme&utm_campaign=imageapi)，支持在 Playground 在线体验或通过 API 接入。
 
 - **[2026-10-19]** 📄 [MOSS-Image 技术报告](https://arxiv.org/abs/2610.23374)已在 arXiv 公开。如果我们的工作对你有帮助，欢迎在 [Hugging Face Papers 上为我们点赞（upvote）](https://huggingface.co/papers/2610.23374)，感谢支持！🤗
